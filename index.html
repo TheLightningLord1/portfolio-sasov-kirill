@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web Developer Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="mainHeader">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">DEV.PORTFOLIO</a>
+                <ul class="nav-links">
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem;">Связаться</a>
+                <button class="mobile-toggle" id="menuToggle">☰</button>
+            </nav>
+        </div>
+        <div id="mobileNav">
+            <ul>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#contact">Контакты</a></li>
+                <li><a href="#contact" class="btn btn-primary" style="width:100%; margin-top:8px;">Связаться</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="container hero-content">
+            <h1>Разработка коммерческих<br>лендингов и веб-сервисов</h1>
+            <p>Создаю адаптивные сайты с высоким уровнем UX, интерактивными калькуляторами и сложной логикой на чистом JavaScript.</p>
+
+            <div class="tech-badges">
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3 / SCSS</span>
+                <span class="badge">JavaScript ES6+</span>
+                <span class="badge">Responsive Design</span>
+                <span class="badge">BEM Methodology</span>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Смотреть работы</a>
+                <a href="#contact" class="btn btn-outline">Обсудить проект</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Портфолио</span>
+                <h2 class="section-title">Избранные проекты</h2>
+                <p class="section-subtitle">Реальные кейсы с работающей бизнес-логикой</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-delay="0">
+                    <div class="project-header">
+                        <h3 class="project-title">BLADE & SHAVE</h3>
+                        <p class="project-desc">Премиальный лендинг барбершопа с темной эстетикой и системой онлайн-записи мастеров.</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JS Animation</span>
+                        <span class="tag">Booking Form</span>
+                    </div>
+                    <a href="https://blade-timber.netlify.app/" class="project-link">Демо проекта →</a>
+                </article>
+
+                <article class="project-card" data-delay="1">
+                    <div class="project-header">
+                        <h3 class="project-title">LUMEN CEILINGS</h3>
+                        <p class="project-desc">Сайт установки натяжных потолков. Ключевая фишка — сложный калькулятор стоимости в реальном времени.</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Complex JS Logic</span>
+                        <span class="tag">Calc Engine</span>
+                        <span class="tag">Mobile First</span>
+                    </div>
+                    <a href="https://lumen-ceilings.netlify.app/" class="project-link">Демо проекта →</a>
+                </article>
+
+                <article class="project-card" data-delay="2">
+                    <div class="project-header">
+                        <h3 class="project-title">LEX & PARTNERS</h3>
+                        <p class="project-desc">Корпоративный сайт юридической фирмы. Реестр дел с живым поиском, фильтрацией и квизом оценки рисков.</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Data Filtering</span>
+                        <span class="tag">Quiz Logic</span>
+                        <span class="tag">Corporate UI</span>
+                    </div>
+                    <a href="https://lex-partners-demo.netlify.app/" class="project-link">Демо проекта →</a>
+                </article>
+
+                <article class="project-card" data-delay="3">
+                    <div class="project-header">
+                        <h3 class="project-title">HEARTH & CRUMB</h3>
+                        <p class="project-desc">Лендинг крафтовой пекарни. Интерактивная витрина товаров, корзина заказа и предзаказ к времени.</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Cart System</span>
+                        <span class="tag">Product Grid</span>
+                        <span class="tag">Order Modal</span>
+                    </div>
+                    <a href="https://hearth-crumb.netlify.app/" class="project-link">Демо проекта →</a>
+                </article>
+
+<article class="project-card" data-delay="3">
+                    <div class="project-header">
+                        <h3 class="project-title">SEVER</h3>
+                        <p class="project-desc">Лендинг магазина одежды. Новые товары, отдельный каталог, рабочая корзина с оформлением.</p>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag">Cart System</span>
+                        <span class="tag">Product Grid</span>
+                        <span class="tag">Order Modal</span>
+                    </div>
+                    <a href="https://sever-demo.netlify.app/" class="project-link">Демо проекта →</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Me / Advantages -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Преимущества</span>
+                <h2 class="section-title">Почему мой код работает</h2>
+                <p class="section-subtitle">Качество, которое видно в деталях</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-delay="0">
+                    <div class="service-icon">🚀</div>
+                    <h3>Чистый код</h3>
+                    <p>Никаких тяжелых библиотек там, где можно обойтись нативным JS. Максимальная скорость загрузки (Green Zone).</p>
+                </div>
+                <div class="service-card" data-delay="1">
+                    <div class="service-icon">📱</div>
+                    <h3>100% Адаптивность</h3>
+                    <p>Подход Mobile-First. Сайт идеально выглядит на iPhone SE, планшете и 4K мониторе.</p>
+                </div>
+                <div class="service-card" data-delay="2">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Сложная логика</h3>
+                    <p>Реализую калькуляторы, корзины, фильтры и динамические формы любой сложности.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Тарифы</span>
+                <h2 class="section-title">Услуги и цены</h2>
+                <p class="section-subtitle">Прозрачные условия для бизнеса</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card" data-delay="0">
+                    <h3>Landing Page</h3>
+                    <div class="service-price">от 3 000 ₽</div>
+                    <ul class="service-list">
+                        <li>Уникальный дизайн-макет</li>
+                        <li>Адаптивная верстка</li>
+                        <li>Базовые анимации</li>
+                        <li>Форма заявки в Telegram</li>
+                        <li>Срок: 3-5 дней</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline" style="width:100%">Заказать</a>
+                </div>
+
+                <div class="pricing-card popular" data-delay="1">
+                    <h3>Web Service / Calc</h3>
+                    <div class="service-price">от 5 000 ₽</div>
+                    <ul class="service-list">
+                        <li>Сложная JS логика</li>
+                        <li>Калькуляторы / Конфигураторы</li>
+                        <li>Фильтрация данных</li>
+                        <li>Интерактивные карты/слайдеры</li>
+                        <li>Срок: 7-10 дней</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="width:100%">Заказать</a>
+                </div>
+
+                <div class="pricing-card" data-delay="2">
+                    <h3>Fix & Support</h3>
+                    <div class="service-price">от 500 ₽</div>
+                    <ul class="service-list">
+                        <li>Исправление багов</li>
+                        <li>Доработка функционала</li>
+                        <li>Оптимизация скорости</li>
+                        <li>Мелкие правки CSS/HTML</li>
+                        <li>Срок: 1-2 дня</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline" style="width:100%">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Контакты</span>
+                <h2 class="section-title">Готовы обсудить проект?</h2>
+                <p class="section-subtitle">Оставьте заявку, и я свяжусь с вами в течение часа</p>
+            </div>
+
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <h3>Давайте работать<br>вместе</h3>
+                    <p>Расскажите о задаче — я подготовлю оценку сроков и стоимости. Первичная консультация бесплатно.</p>
+
+                    <div class="contact-item">
+                        <span>✉️</span> sasovk43@mail.ru
+                    </div>
+                    <div class="contact-item">
+                        <span>📱</span> +7 (988) 363-40-99
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://t.me/Lightning" target="_blank" class="social-btn" title="Telegram">TG</a>
+                        <a href="https://wa.me/79883634099" target="_blank" class="social-btn" title="WhatsApp">WA</a>
+                        <a href="https://github.com/TheLightningLord1" target="_blank" class="social-btn" title="GitHub">GH</a>
+                    </div>
+                </div>
+
+                <form id="contactForm">
+                    <input type="text" id="formName" placeholder="Ваше имя" required>
+                    <input type="text" id="formContact" placeholder="Telegram или Телефон" required>
+                    <textarea id="formMessage" rows="4" placeholder="Кратко о задаче (например: нужен калькулятор для сайта)" required></textarea>
+                    <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dev Portfolio Hub. Все права защищены.</p>
+            <p style="margin-top: 8px; opacity: 0.6;">Политика конфиденциальности</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
